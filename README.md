@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi there, I'm Salman! 👋
 
-<!--
-**salmansanaofficial0-hash/salmansanaofficial0-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend & full-stack developer focused on building scalable, production-grade applications and cloud architectures. Currently leveraging premium developer tools to build high-performance micro-services.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm working on
+- 🛠️ Building optimized Full-Stack web applications.
+- 📦 Integrating robust backend databases and cloud deployment strategies.
+- 🌐 Connecting custom domains and setting up live application monitoring.
+
+### 🛠️ Tech Stack & Ecosystem
+
+| Frontend | Backend & DB | DevTools & Cloud |
+| :--- | :--- | :--- |
+| **HTML5 / CSS3 / JS** | **Node.js / Python** | **Docker** |
+| **React / Next.js** | **Supabase / PostgreSQL** | **Git & GitHub Pro** |
+| **TailwindCSS** | **MongoDB** | **Vercel / Netlify / Cloudflare** |
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=salmansanaofficial0-hash&show_icons=true&theme=tokyonight&count_private=true" alt="Salman's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmansanaofficial0-hash&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
+</p>
+
+---
+
+### 🌟 Featured Projects
+
+#### 📈 Project One Name
+> A full-stack application built to solve [specific problem]. Features live data processing and microservice architecture.
+- **Tech:** Next.js, Supabase, Docker, Vercel
+- **Live Demo:** `https://your-custom-domain.dev`
+
+#### ⚙️ Project Two Name
+> A high-performance API wrapper utilizing automated cloud workflows.
+- **Tech:** Node.js, Cloudflare Pages, MongoDB
+- **Repository:** `[Link to Repo]`
+
+---
+
+### 🤝 Connect with me
+- **Portfolio:** [yourname.dev](https://yourname.dev)
+- **LinkedIn:** [linkedin.com/in/yourusername](https://linkedin.com/in/yourusername)
+- **Email:** your.email@example.com
