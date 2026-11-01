@@ -44,5 +44,5 @@ Backend & full-stack developer focused on building scalable, production-grade ap
 
 ### 🤝 Connect with me
 - **Portfolio:** [salmansana.me](https://salmansana.me)
-- **LinkedIn:** [linkedin.com/in/yourusername](](https://www.linkedin.com/in/salman-sana/))
+- **LinkedIn:** [linkedin.com/in/salman-sana/](](https://www.linkedin.com/in/salman-sana/))
 - **Email:** salmanasana@jasasalution.com.pk
